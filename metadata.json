@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinder Aperture",
+  "description": "A professional, high-fidelity cognitive aperture application for structured uncertainty-navigation across scientific and financial domains, utilizing an 8-layered analytical pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

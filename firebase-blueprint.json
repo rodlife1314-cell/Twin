@@ -1,0 +1,73 @@
+{
+  "entities": {
+    "AuditDispatch": {
+      "title": "AuditDispatch",
+      "description": "Represents a committed secure sovereign ledger dispatch audit transaction.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The unique dispatch audit record ID."
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "ISO 8601 formatting timestamp when recorded."
+        },
+        "operatorName": {
+          "type": "string",
+          "description": "The operator identifying stamp."
+        },
+        "signature": {
+          "type": "string",
+          "description": "Secured cryptography signature key."
+        },
+        "asset": {
+          "type": "string",
+          "description": "The target asset/category, e.g. GOLD FUTURES or SPECTRA7/SA."
+        },
+        "directive": {
+          "type": "string",
+          "description": "The selected tactical pathway directive."
+        },
+        "status": {
+          "type": "string",
+          "description": "Current state verification label."
+        },
+        "origin": {
+          "type": "string",
+          "description": "Sovereign platform origin."
+        },
+        "domain": {
+          "type": "string",
+          "description": "Lens system domain, e.g. SPECTRA7 or WALLSTREET."
+        },
+        "recordSource": {
+          "type": "string",
+          "description": "Rapids telemetry compression blob metadata source."
+        },
+        "operatorCertified": {
+          "type": "boolean",
+          "description": "Check status if operator verified all frictions."
+        },
+        "dispatchToken": {
+          "type": "string",
+          "description": "Verified JEMMA/HERMES crystal dispatch cryptographic token metadata."
+        }
+      },
+      "required": [
+        "id",
+        "timestamp",
+        "operatorName",
+        "signature",
+        "asset",
+        "status"
+      ]
+    }
+  },
+  "firestore": {
+    "/audits/{auditId}": {
+      "schema": "AuditDispatch",
+      "description": "Collection of sovereign dispatch auditing sessions."
+    }
+  }
+}
